@@ -1,0 +1,5 @@
+Total lines: 1
+Total words: 2
+Word frequencies:
+hello: 1
+world: 1

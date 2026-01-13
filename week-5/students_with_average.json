@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Valera",
+        "age": 20,
+        "grades": [
+            85,
+            90,
+            78
+        ],
+        "average_grade": 84.33333333333333
+    },
+    {
+        "name": "Sagit",
+        "age": 22,
+        "grades": [
+            88,
+            76,
+            92
+        ],
+        "average_grade": 85.33333333333333
+    }
+]

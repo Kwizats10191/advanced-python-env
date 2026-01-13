@@ -1,4 +1,3 @@
-from operator import truediv
 
 n=int(input())
 

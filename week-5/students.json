@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Valera",
+    "age": 20,
+    "grades": [85, 90, 78]
+  },
+  {
+    "name": "Sagit",
+    "age": 22,
+    "grades": [88, 76, 92]
+  }
+]
