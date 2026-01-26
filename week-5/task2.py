@@ -6,7 +6,7 @@ def averages(input_file, output_file):
 
     for student in students:
         grades = student["grades"]
-        average = sum(grades) / len(grades) if grades else 0
+        average = int(sum(grades) / len(grades)) if grades else 0
         student["average_grade"] = average
 
     with open(output_file, "w", encoding="utf-8") as file:
